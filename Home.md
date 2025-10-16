@@ -1,4 +1,4 @@
-Welcome to the Research wiki!
+#Welcome to the Research wiki!
 
 This is where you can access our Research Wiki describing our past,
 current and future areas of research. This is where all of our products
